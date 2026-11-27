@@ -1,0 +1,42 @@
+/* Gobble Dash — page shell: dark autumn backdrop, centred canvas. */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #241a12;
+  color: #fff8e7;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+}
+
+canvas {
+  display: block;
+  width: min(1280px, 100%);
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+  background: #f4845f;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+
+.hint {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  color: rgba(255, 248, 231, 0.75);
+  text-align: center;
+}
